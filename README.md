@@ -52,7 +52,7 @@ Tres herramientas web que he creado para **Nocturne Souls**, mi marca de ropa. C
     <td width="33%" valign="top">
       <h3><a href="https://github.com/PedroCobosLara/nocturne-insights">📊 Nocturne Insights</a></h3>
       <p>Aplicación web en Java que calcula el beneficio real por producto y por mes y lo muestra en un panel con gráficos.</p>
-      <p><code>Java</code> <code>SQL</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><code>Java</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
     </td>
   </tr>
 </table>
