@@ -25,11 +25,11 @@ Desarrollador de aplicaciones web con base en Málaga, formado en **Desarrollo d
 
 ---
 
-## 🎯 Intereses
+## 🎯 Porfolio
 
-- **Backend:** lógica de negocio, bases de datos y APIs.
-- **Frontend:** interfaces claras, responsive y accesibles.
-- Aprender a unir ambas partes en aplicaciones completas y a explorar nuevas tecnologías.
+https://pedrocoboslara.github.io/porfolio/
+
+- Aprender a unir y a explorar nuevas tecnologías.
 
 ---
 
