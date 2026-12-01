@@ -29,7 +29,7 @@ Desarrollador de aplicaciones web con base en Málaga, formado en **Desarrollo d
 
 https://pedrocoboslara.github.io/porfolio/
 
-- Aprender a unir y a explorar nuevas tecnologías.
+Aquí puedes descubrir muchas cosas más sobre mi, además, me gustaría aprender a unir y a explorar nuevas tecnologías.
 
 ---
 
