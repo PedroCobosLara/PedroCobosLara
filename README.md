@@ -21,7 +21,7 @@ Desarrollador de aplicaciones web con base en Málaga, formado en **Desarrollo d
 - **Frontend:** HTML, CSS, JavaScript
 - **Backend:** PHP, Java
 - **Bases de datos:** PL/SQL
-- **Herramientas:** Git, GitHub, Shopify
+- **Herramientas:** Git, GitHub, Shopify, WordPress
 
 ---
 
