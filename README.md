@@ -18,10 +18,10 @@ Desarrollador de aplicaciones web con base en Málaga, formado en **Desarrollo d
 ![CSS](https://img.shields.io/badge/CSS-6E40C9?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-6E40C9?style=flat-square)
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** PHP, Java
-- **Bases de datos:** PL/SQL
-- **Herramientas:** Git, GitHub, Shopify, WordPress
+- **Frontend:** HTML, CSS, JavaScript.
+- **Backend:** PHP, Java.
+- **Bases de datos:** PL/SQL.
+- **Herramientas:** Git, GitHub, Shopify, WordPress, VS Code.
 
 ---
 
