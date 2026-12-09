@@ -63,3 +63,4 @@ Tres herramientas web que he creado para **Nocturne Souls**, mi marca de ropa. C
 
 [![Email](https://img.shields.io/badge/Email-pedrocoboslara@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:pedrocoboslara@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro_Cobos_Lara-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-cobos-lara)
+tlf: +34 744 602 619
